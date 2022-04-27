@@ -1,9 +1,11 @@
-Solved
+1.Solved
 
-Solved
+2.Solved
 
-Solved
+3.Solved
 
-Solved
+4.Solved
 
-Solved
+5.Solved
+
+6.Solved
