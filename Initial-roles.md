@@ -1,9 +1,9 @@
 First Role assignments:
 
 Front-end:
-1) losing page / register page fred
+1) login page / register page fred
 
-2) survey page  Alex
+2) survey page /google graph  Alex
 
 Back end:
 
